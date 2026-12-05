@@ -1,0 +1,2 @@
+mercadopago @ git+https://github.com/mercadopago/sdk-python.git@60f79c7976179351c6ca09845ebf650adff733b9
+python-dotenv==1.2.1
